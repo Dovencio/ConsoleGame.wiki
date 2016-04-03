@@ -9,3 +9,5 @@ You will then Type in one of the flowing:
 5. `help`  
 6. `Quest`  
 7. `Test`  
+  
+Currently, there is no caps support (It Is CaPs SeNcItIvE.) 
